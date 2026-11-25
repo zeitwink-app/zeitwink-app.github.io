@@ -39,6 +39,7 @@ ul{padding-left:20px}
 li{margin:.35em 0}
 .schritte{margin:8px 0 0;padding-left:22px}
 footer{margin-top:36px;font-size:14px}
+.btn.aus{opacity:.6;cursor:default}
 </style>
 </head>
 <body>
@@ -49,7 +50,9 @@ footer{margin-top:36px;font-size:14px}
 
 <div class="knoepfe">
 <a class="btn" href="https://apps.apple.com/de/app/id6833126127" target="_blank" rel="noopener">Für iPhone im App Store laden</a>
-<a class="btn zwei" href="#android">Für Android (Testphase)</a>
+<!-- Android: sobald Zeitwink öffentlich bei Google Play ist, ANDROID_LIVE unten auf true setzen -->
+<a class="btn zwei" id="play" href="https://play.google.com/store/apps/details?id=de.zeitwink.app" target="_blank" rel="noopener">Für Android bei Google Play laden</a>
+<span class="btn zwei aus" id="play-bald">Android: bald bei Google Play</span>
 </div>
 <p class="leise">Kostenlos. Kein Konto, keine Anmeldung, keine Werbenetzwerke.</p>
 
@@ -74,16 +77,8 @@ footer{margin-top:36px;font-size:14px}
 <h2>Deine Daten bleiben bei dir</h2>
 <p>Alles wird nur auf deinem Handy gespeichert. Kein Benutzerkonto, kein Tracking, keine Analyse-Dienste. Du kannst jederzeit alles löschen.</p>
 
-<h2 id="android">Android: so kommst du in die Testphase</h2>
-<div class="karte">
-<p style="margin-top:0">Bei Google Play läuft Zeitwink noch als Test. Mitmachen geht in zwei Schritten:</p>
-<ol class="schritte">
-<li><a href="https://groups.google.com/g/zeitwink-tester" target="_blank" rel="noopener">Der Testgruppe beitreten</a> (mit deinem Google-Konto, ein Klick auf „Gruppe beitreten“)</li>
-<li><a href="https://play.google.com/apps/testing/de.zeitwink.app" target="_blank" rel="noopener">Test-Teilnahme bestätigen und App laden</a></li>
-</ol>
-<p class="leise" style="margin-bottom:0">Danach kommen Updates ganz normal über Google Play.</p>
-</div>
 
 <footer class="leise">Zeitwink ersetzt keine Rechts-, Steuer- oder medizinische Beratung. Ein privates Projekt. Fragen: <a href="mailto:kontakt@wemanage.de">kontakt@wemanage.de</a></footer>
+<script>var ANDROID_LIVE = false; document.getElementById(ANDROID_LIVE ? 'play-bald' : 'play').style.display = 'none';</script>
 </body>
 </html>
